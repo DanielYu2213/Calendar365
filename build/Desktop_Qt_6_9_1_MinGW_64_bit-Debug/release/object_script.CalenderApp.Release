@@ -1,0 +1,11 @@
+release/main.o
+release/mainwindow.o
+release/Month.o
+release/Date.o
+release/CalendarData.o
+release/secondwindow.o
+release/Event.o
+release/qrc_resource.o
+release/moc_mainwindow.o
+release/moc_secondwindow.o
+release/moc_ClickableLabel.o

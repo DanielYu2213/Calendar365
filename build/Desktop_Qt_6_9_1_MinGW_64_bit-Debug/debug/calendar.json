@@ -1,0 +1,5059 @@
+[
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Happy new Year !"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Monday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Australia Day"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 31,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 1,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 2,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 31,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 3,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Friday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Good Friday"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Easter Saturday"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Easter Sunday"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Monday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Easter Monday"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffc0cb",
+                        "text": "Suki's Birthday"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Anzac Day"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 4,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Mother's Day"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffc0cb",
+                        "text": "Daniel's birthday"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 31,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 5,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 6,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 31,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 7,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 31,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 8,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Father's Day"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 9,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 31,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 10,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 11,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    },
+    {
+        "dates": [
+            {
+                "day": 1,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 2,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 3,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 4,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 5,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 6,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 7,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 8,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 9,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 10,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 11,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 12,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 13,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 14,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 15,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 16,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 17,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 18,
+                "dayType": "Friday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 19,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 20,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 21,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 22,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 23,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 24,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 25,
+                "dayType": "Friday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Christmas Day"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                    {
+                        "color": "#ff0000",
+                        "text": "Class 1"
+                    }
+                ],
+                "year": 2026
+            },
+            {
+                "day": 26,
+                "dayType": "Saturday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Boxing Day"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 27,
+                "dayType": "Sunday",
+                "defaultNotes": [
+                    {
+                        "color": "#ffff00",
+                        "text": "Boxing Day (substitute day)"
+                    }
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 28,
+                "dayType": "Monday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 29,
+                "dayType": "Tuesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 30,
+                "dayType": "Wednesday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            },
+            {
+                "day": 31,
+                "dayType": "Thursday",
+                "defaultNotes": [
+                ],
+                "events": [
+                ],
+                "month": 12,
+                "note": "",
+                "notes": [
+                ],
+                "year": 2026
+            }
+        ]
+    }
+]
